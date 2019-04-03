@@ -1,4 +1,4 @@
 # Documentation.
-[Github Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-[Sphinx](http://www.sphinx-doc.org/en/master/)
-[Sphinx theme](https://github.com/rtfd/sphinx_rtd_theme)
+*[Github Markdown cheat sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+*[Sphinx](http://www.sphinx-doc.org/en/master/)
+*[Sphinx theme](https://github.com/rtfd/sphinx_rtd_theme)
